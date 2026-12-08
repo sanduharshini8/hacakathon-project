@@ -1,2 +1,2 @@
-# hacakathon-project
+# hackathon-project
 hackathon project description
